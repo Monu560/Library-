@@ -1,0 +1,733 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\booksearch.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\booksearch.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|c:\\users\\pc\\source\\repos\\libfinalcss\\libfinalcss\\allbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\allbook.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\allbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\allbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\booksearch.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\booksearch.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\booksearch1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\booksearch1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\detailbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\detailbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\detailstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\detailstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\newstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\newstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\studentsearch.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\studentsearch.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\studentsearch.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\studentsearch.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\newstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\newstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\aprovedetail.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\aprovedetail.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\aprovedetail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\aprovedetail.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\allrequest1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\allrequest1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\bookrequest.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\bookrequest.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\strequest1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\strequest1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\sprequest.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\sprequest.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\sprequest.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\sprequest.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\allbook1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\allbook1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|c:\\users\\pc\\source\\repos\\libfinalcss\\libfinalcss\\adminpanel.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\adminpanel.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\studentpanel.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\studentpanel.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\detailstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\detailstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\request1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\request1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\bookrequest.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\bookrequest.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\strequest1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\strequest1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\allrequest1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\allrequest1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\newstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\newstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\stprofile1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\stprofile1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\newbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\newbook.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\myissue1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\myissue1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\booksubmit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\booksubmit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\bookissue.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\bookissue.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\allstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\allstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\stprofile1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\stprofile1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\booksearch1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\booksearch1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\myissue1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\myissue1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|C:\\Users\\pc\\source\\repos\\LibFinalCSS\\libfinalcss\\allbook1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DD66D7F-9636-455B-9613-EE977AB25203}|LibFinalCSS\\LibFinalCSS.csproj|solutionrelative:libfinalcss\\allbook1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "request1.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\request1.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\request1.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\request1.aspx",
+              "RelativeToolTip": "LibFinalCSS\\request1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T16:44:59.044Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "allbook.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\allbook.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\allbook.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T15:19:57.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "detailbook.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\detailbook.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\detailbook.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\detailbook.aspx",
+              "RelativeToolTip": "LibFinalCSS\\detailbook.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-18T15:37:21.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "booksearch1.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch1.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\booksearch1.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch1.aspx",
+              "RelativeToolTip": "LibFinalCSS\\booksearch1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T17:14:47.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "booksearch.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\booksearch.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch.aspx",
+              "RelativeToolTip": "LibFinalCSS\\booksearch.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-16T14:35:53.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "booksearch.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\booksearch.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\booksearch.aspx.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv0sAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T12:37:22.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "allbook.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\allbook.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook.aspx*",
+              "RelativeToolTip": "LibFinalCSS\\allbook.aspx*",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-18T15:19:41.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "detailstudent.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\detailstudent.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\detailstudent.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\detailstudent.aspx",
+              "RelativeToolTip": "LibFinalCSS\\detailstudent.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-15T14:55:13.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "newstudent.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newstudent.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\newstudent.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newstudent.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\newstudent.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T14:23:47.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "studentsearch.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\studentsearch.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\studentsearch.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\studentsearch.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\studentsearch.aspx.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T13:06:30.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "studentsearch.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\studentsearch.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\studentsearch.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\studentsearch.aspx",
+              "RelativeToolTip": "LibFinalCSS\\studentsearch.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-15T14:56:57.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "newstudent.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newstudent.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\newstudent.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newstudent.aspx",
+              "RelativeToolTip": "LibFinalCSS\\newstudent.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-18T13:46:28.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "aprovedetail.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\aprovedetail.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\aprovedetail.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\aprovedetail.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\aprovedetail.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T15:08:25.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "aprovedetail.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\aprovedetail.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\aprovedetail.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\aprovedetail.aspx",
+              "RelativeToolTip": "LibFinalCSS\\aprovedetail.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-15T14:59:41.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "allrequest1.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allrequest1.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\allrequest1.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allrequest1.aspx",
+              "RelativeToolTip": "LibFinalCSS\\allrequest1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T17:17:04.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "bookrequest.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\bookrequest.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\bookrequest.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\bookrequest.aspx",
+              "RelativeToolTip": "LibFinalCSS\\bookrequest.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-18T15:22:05.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "strequest1.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\strequest1.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\strequest1.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\strequest1.aspx",
+              "RelativeToolTip": "LibFinalCSS\\strequest1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T17:16:36.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "sprequest.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\sprequest.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\sprequest.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\sprequest.aspx",
+              "RelativeToolTip": "LibFinalCSS\\sprequest.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-15T14:49:04.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "sprequest.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\sprequest.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\sprequest.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\sprequest.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\sprequest.aspx.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T13:51:01.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "allbook1.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook1.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\allbook1.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook1.aspx",
+              "RelativeToolTip": "LibFinalCSS\\allbook1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T17:15:03.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminPanel.Master",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\AdminPanel.Master",
+              "RelativeDocumentMoniker": "LibFinalCSS\\AdminPanel.Master",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\AdminPanel.Master",
+              "RelativeToolTip": "LibFinalCSS\\AdminPanel.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-17T13:58:37.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentPanel.Master",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\StudentPanel.Master",
+              "RelativeDocumentMoniker": "LibFinalCSS\\StudentPanel.Master",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\StudentPanel.Master",
+              "RelativeToolTip": "LibFinalCSS\\StudentPanel.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T17:09:37.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "strequest1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\strequest1.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\strequest1.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\strequest1.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\strequest1.aspx.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T13:50:52.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\Login.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\Login.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\Login.aspx",
+              "RelativeToolTip": "LibFinalCSS\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-16T14:04:07.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "logout.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\logout.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\logout.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\logout.aspx",
+              "RelativeToolTip": "LibFinalCSS\\logout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-16T14:27:10.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "detailstudent.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\detailstudent.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\detailstudent.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\detailstudent.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\detailstudent.aspx.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvx4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T13:16:39.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "bookrequest.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\bookrequest.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\bookrequest.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\bookrequest.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\bookrequest.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T13:14:16.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "allrequest1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allrequest1.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\allrequest1.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allrequest1.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\allrequest1.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T12:29:58.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "newstudent.aspx.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newstudent.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\newstudent.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newstudent.aspx.cs [Design]",
+              "RelativeToolTip": "LibFinalCSS\\newstudent.aspx.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T12:48:38.588Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\Login.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T14:08:06.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "stprofile1.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\stprofile1.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\stprofile1.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\stprofile1.aspx",
+              "RelativeToolTip": "LibFinalCSS\\stprofile1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T17:14:06.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "newbook.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newbook.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\newbook.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\newbook.aspx",
+              "RelativeToolTip": "LibFinalCSS\\newbook.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-18T14:31:08.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "myissue1.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\myissue1.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\myissue1.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\myissue1.aspx",
+              "RelativeToolTip": "LibFinalCSS\\myissue1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-14T17:15:21.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "home.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\home.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\home.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\home.aspx",
+              "RelativeToolTip": "LibFinalCSS\\home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-17T13:45:57.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "booksubmit.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksubmit.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\booksubmit.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksubmit.aspx",
+              "RelativeToolTip": "LibFinalCSS\\booksubmit.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-18T15:34:47.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "bookissue.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\bookissue.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\bookissue.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\bookissue.aspx",
+              "RelativeToolTip": "LibFinalCSS\\bookissue.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-17T16:50:11.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "allstudent.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allstudent.aspx",
+              "RelativeDocumentMoniker": "LibFinalCSS\\allstudent.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allstudent.aspx",
+              "RelativeToolTip": "LibFinalCSS\\allstudent.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-18T15:15:28.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "stprofile1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\stprofile1.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\stprofile1.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\stprofile1.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\stprofile1.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T12:35:40.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "booksearch1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch1.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\booksearch1.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\booksearch1.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\booksearch1.aspx.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T13:00:48.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "myissue1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\myissue1.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\myissue1.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\myissue1.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\myissue1.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T13:34:58.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "allbook1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook1.aspx.cs",
+              "RelativeDocumentMoniker": "LibFinalCSS\\allbook1.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\LibFinalCSS\\LibFinalCSS\\allbook1.aspx.cs",
+              "RelativeToolTip": "LibFinalCSS\\allbook1.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T13:06:09.915Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
